@@ -1,0 +1,5 @@
+Strategy,Python_g,Simulink_g,Difference_pct
+Rule-based,369,369,0
+Fuzzy logic,366.6,366.6,-0
+Adaptive ECMS,337.7,337.7,-0.01
+ECMS (tuned),333.1,333.1,-0

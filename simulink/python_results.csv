@@ -1,0 +1,7 @@
+Strategy,Fuel [g],Final SOC,SOC-corrected fuel [g],L/100 km,vs. DP optimum [%],Offline compute [s],Decision time per step [ms],Needs future / training
+Rule-based,415.0,0.724,369.0,4.49,10.8,0.0,0.009,no
+Fuzzy logic,367.6,0.603,366.6,4.46,10.0,0.0,0.047,no
+Adaptive ECMS,342.3,0.613,337.7,4.11,1.4,0.0,0.023,no
+ECMS (tuned),333.1,0.6,333.1,4.05,0.0,0.7,0.023,yes (to tune s)
+Dynamic Programming,334.0,0.602,333.1,4.05,0.0,0.34,0.01,yes (whole cycle)
+Q-learning,302.1,0.472,349.5,4.25,4.9,89.3,0.016,training data

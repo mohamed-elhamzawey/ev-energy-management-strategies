@@ -1,0 +1,5 @@
+Strategy,Fuel_g,Final_SOC,SOC_corrected_fuel_g,L_per_100km
+Rule-based,415,0.724,369,4.49
+Fuzzy logic,367.6,0.603,366.6,4.46
+Adaptive ECMS,342.3,0.613,337.7,4.11
+ECMS (tuned),333.1,0.6,333.1,4.05
