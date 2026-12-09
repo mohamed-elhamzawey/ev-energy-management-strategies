@@ -1,0 +1,8 @@
+{
+  "cycle": "NEDC",
+  "distance_km": 11.028,
+  "duration_s": 1180,
+  "ecms_tuned_s": 3.2003,
+  "soc_start": 0.6,
+  "quick": false
+}
